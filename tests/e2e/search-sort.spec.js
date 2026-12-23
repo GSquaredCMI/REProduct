@@ -240,6 +240,7 @@ test.describe("new on manufacturers' sites", () => {
   });
 
   test('no scan yet', async ({ page }) => {
+    await page.route('**/new-products.json', (route) => route.fulfill({ json: { scanned: null, manufacturers: [] } }));
     await page.goto('#/settings');
     await expect(page.locator('section[aria-labelledby="h-news"]')).toContainText('No scan yet');
     await expect(page.locator('#settings-link')).not.toHaveClass(/has-news/);
