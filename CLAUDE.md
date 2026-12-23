@@ -1,5 +1,7 @@
 # CLAUDE.md: RF Line Card App
 
+History, past decisions, the account handover and open items are in `docs/HANDOVER.md`. Read it at the start of a session when the task touches any of those.
+
 ## What this is
 
 An offline-first web app (PWA) that a manufacturer's sales rep uses during customer visits to present his line card. The rep firm focuses on RF front-end components.
